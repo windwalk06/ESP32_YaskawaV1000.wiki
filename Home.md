@@ -11,5 +11,5 @@ The Max485 Board used in this project can be found at:
 The Yaskawa V1000 is a piece of industrial equipment and can be sourced from various distributors and online resources.
 Use caution in the event that you purchase a refurbished unit, as these units don't often die of natural causes.
 
-
+The start of this project stemmed from [WiFi-Kit-32-NTP-Clock](https://www.instructables.com/id/WiFi-Kit-32-NTP-Clock/)
 
