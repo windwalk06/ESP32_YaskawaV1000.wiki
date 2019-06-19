@@ -13,3 +13,5 @@ Use caution in the event that you purchase a refurbished unit, as these units do
 
 The start of this project stemmed from [WiFi-Kit-32-NTP-Clock](https://www.instructables.com/id/WiFi-Kit-32-NTP-Clock/)
 
+Max485 controls were based off of this [Video](https://www.youtube.com/watch?v=NJAXs3T4NRg)
+In this Video he recommends bonding the read enable and write enable pins which i'm not 100% sure will function as we want when it comes time to capture the response from our VFD, but for the purposes of commanding the VFD it will work.
